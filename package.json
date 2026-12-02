@@ -1,0 +1,21 @@
+{
+  "name": "x402-allswap-guard",
+  "version": "1.0.0",
+  "description": "Pre-payment multichain address, checksum, and destination memo/tag validation guard for x402 payment clients and facilitators.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "homepage": "https://allswap.io/tools/address-validator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mh185/x402-allswap-guard.git"
+  },
+  "keywords": [
+    "x402",
+    "payment-guard",
+    "address-validation",
+    "allswap",
+    "checksum",
+    "memo"
+  ]
+}
